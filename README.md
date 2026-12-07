@@ -4,6 +4,9 @@ A free tick-box checklist for inspecting a used laptop before you pay: outside, 
 
 Included here is a small browser extension (works in Edge, Chrome and Firefox) that shows the checklist in a popup and remembers what you ticked. It stores data only in your own browser and sends nothing anywhere.
 
+## Get it
+Microsoft Edge Add-ons (free): https://microsoftedge.microsoft.com/addons/detail/imppepppobhcgajnpibiphhikfaoimni
+
 ## Install for testing
 1. Download this repository.
 2. Edge/Chrome: open the extensions page, switch on Developer mode, choose "Load unpacked", pick the folder.
