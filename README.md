@@ -7,6 +7,8 @@ Included here is a small browser extension (works in Edge, Chrome and Firefox) t
 ## Get it
 Microsoft Edge Add-ons (free): https://microsoftedge.microsoft.com/addons/detail/imppepppobhcgajnpibiphhikfaoimni
 
+Firefox Add-ons (free): https://addons.mozilla.org/en-US/firefox/addon/used-laptop-buying-checklist/
+
 ## Install for testing
 1. Download this repository.
 2. Edge/Chrome: open the extensions page, switch on Developer mode, choose "Load unpacked", pick the folder.
